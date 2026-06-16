@@ -4,7 +4,10 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "commit": "cz"
+    "commit": "cz",
+    "dev": "bun run --filter \"**\" dev",
+    "format": "prettier --write \"**/*.{ts,tsx}\"",
+    "api:drizzle": "bun run --filter \"api\" drizzle:push && bun run --filter \"api\" drizzle:records"
   },
   "workspaces": [
     "packages/*"
@@ -19,6 +22,8 @@
     "commitizen": "^4.3.2",
     "eslint": "^10.5.0",
     "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
     "prettier": "^3.8.4",
     "typescript-eslint": "^8.61.1"

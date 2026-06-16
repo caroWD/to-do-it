@@ -1,0 +1,6 @@
+export * from './AddTeamPermission'
+export * from './EditTeamPermission'
+export * from './FindAllTeamPermission'
+export * from './FindOneTeamPermission'
+export * from './RemoveTeamPermission'
+export * from './ToggleTeamPermission'
