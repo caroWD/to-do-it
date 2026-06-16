@@ -1,0 +1,34 @@
+{
+  "name": "to-do-it",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "commit": "cz"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@commitlint/cli": "^21.0.2",
+    "@commitlint/config-conventional": "^21.0.2",
+    "@commitlint/cz-commitlint": "^21.0.2",
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^2.0.0",
+    "@types/bun": "latest",
+    "commitizen": "^4.3.2",
+    "eslint": "^10.5.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.6.0",
+    "prettier": "^3.8.4",
+    "typescript-eslint": "^8.61.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "config": {
+    "commitizen": {
+      "path": "cz-conventional-changelog"
+    }
+  }
+}
